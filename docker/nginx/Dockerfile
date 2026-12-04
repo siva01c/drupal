@@ -1,4 +1,4 @@
-FROM nginx:1.31.7
+FROM nginx:1.31.10
 
 WORKDIR /var/www/html
 
